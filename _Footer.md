@@ -1,1 +1,0 @@
-![](https://cdn.discordapp.com/attachments/761672328630501447/771259607732715560/xynox-banner.png)
