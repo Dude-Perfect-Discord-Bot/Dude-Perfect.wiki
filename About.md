@@ -26,4 +26,4 @@ I'm Arindam Hazra. You can call me Xynox if you want, or you can call me Arindam
 
 **Your Testimonial Here**
 >**Does your community benefit from Dude Perfect?**
-> Want to share your experience and how the Dude Perfect has helped make your community manageable? Feel free to contact me (Arindam#8695) with a description of your community and how Dude Perfect has helped it, and you may see your review posted here!
+> Want to share your experience and how the Dude Perfect has helped make your community manageable? Feel free to create an issue or contact me (Arindam#8695) with a description of your community and how Dude Perfect has helped it, and you may see your review posted here!
