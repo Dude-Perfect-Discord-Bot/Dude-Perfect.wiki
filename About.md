@@ -24,14 +24,14 @@ I'm Arindam Hazra. You can call me Xynox if you want, or you can call me Arindam
 
 ## Testimonials
 
-**d.sharp__#4040** (ID: 564397184716374026)
-> Excellent bot. I'm using it since the beginning (I guess :), uptime is very good. Excellent work, very useful bot. Full review about Dude Perfect by Dsharp is given [here](https://github.com/Dude-Perfect-Discord-Bot/Dude-Perfect/issues/108).
+[**d.sharp__#4040**](https://github.com/Dude-Perfect-Discord-Bot/Dude-Perfect/issues/108 "Full review about Dude Perfect by Dsharp.") (ID: 564397184716374026)
+> Excellent bot. I'm using it since the beginning (I guess :), uptime is very good. Excellent work, very useful bot.
 
-**Dhruvin#3570** (ID: 767992139850055702)
-> One of the best Multipurpose Discord Bots I could get, Highly Recommend it. The Codebase is also pretty explanatory and good for those who want to learn. Full review about Dude Perfect by Dhruvin is given [here](https://github.com/Dude-Perfect-Discord-Bot/Dude-Perfect/issues/109).
+[**Dhruvin#3570**](https://github.com/Dude-Perfect-Discord-Bot/Dude-Perfect/issues/109 "Full review about Dude Perfect by Dhruvin Purohit.") (ID: 767992139850055702)
+> One of the best Multipurpose Discord Bots I could get, Highly Recommend it. The Codebase is also pretty explanatory and good for those who want to learn.
 
-**KevinSidd#0009** (ID: 528627987667615755)
-> I have been using dude perfect for a long time, The UI of the bot is very clean and easy to use, I have found Dude Perfect very useful. Full review about Dude Perfect by Kevin is given [here](https://github.com/Dude-Perfect-Discord-Bot/Dude-Perfect/issues/111).
+[**KevinSidd#0009**](https://github.com/Dude-Perfect-Discord-Bot/Dude-Perfect/issues/111 "Full review about Dude Perfect by KevinSidd.") (ID: 528627987667615755)
+> I have been using dude perfect for a long time, The UI of the bot is very clean and easy to use, I have found Dude Perfect very useful.
 
 **Your Testimonial Here**
 >**Does your community benefit from Dude Perfect?**
