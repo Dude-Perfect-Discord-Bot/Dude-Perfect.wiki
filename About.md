@@ -8,11 +8,11 @@ Dude Perfect is just another Discord bot, he is upgrading day by day to bring a 
 
 Dude Perfect is a Discord bot that is concerned to make community engagement as well as management perfect. Here Dude Perfect offers several modules ie. Information, Utilities, Management, etc. which makes one manage their server manageable easily. 
 
-* **Fun** - This module needs no description.
-* **Information** - All commands related to the user and their servers.
-* **Utilities** - Simple things which make the utilization of the bot easier.
-* **Management** - All features which help one to set up a Discord server easily.
-* **Music, Moderation, Economy, etc.** - Will be implemented in the future.
+* Fun - This module needs no description.
+* Information - All commands related to the user and their servers.
+* Utilities - Simple things which make the utilization of the bot easier.
+* Management - All features which help one to set up a Discord server easily.
+* Music, Moderation, Economy, etc. - Will be implemented in the future.
 
 ## History and Motivation
 
